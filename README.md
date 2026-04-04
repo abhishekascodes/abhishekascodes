@@ -22,6 +22,10 @@
 
 ## 🚀 Signature Projects
 
+### 🌌 [POLARIS](https://github.com/abhishekascodes/polaris) - *AI Policy Stability Benchmark*
+Research-grade multi-objective governance simulation for benchmarking RL agents. Features a 21-dimensional state space, 16 policy levers, 4-layer causal transition engine, and stochastic event shocks. Validated through **239 formal checks (100% pass)** with 261K+ mathematical invariant verifications. Central finding: the **Social Stability Bottleneck** — satisfaction collapse dominates long-horizon policy failure. Published with full research paper.
+
+
 ### 🛡️ [UntitledOS](#) - *Encrypted Operating System*
 Architected a non-Linux encrypted OS from scratch, prioritizing speed, privacy, and system-level encryption. Features a native GUI, real-time monitoring, and a modular architecture targeted at power users and cyber-operatives.
 
